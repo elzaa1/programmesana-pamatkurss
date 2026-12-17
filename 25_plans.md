@@ -35,3 +35,4 @@
 | mazs | 50 | 0.2 | 10.0 | 1.0 | 0.0 |
 | vidējs | 75 | 0.4 | 30.0 | 3.0 | 0.0 |
 | liels | 100 | 0.65 | 65.0 | 6.0 | 5.0 |
+# Formulu vērts pārbaudīt, jo tā var ātri pamanīt ja formula ir nepareizi uzrakstīta
